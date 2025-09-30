@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home_Lumi</title>
+    <link rel="stylesheet" href="CSS/swiper-bundle.min.css">
+    <link rel="stylesheet" href="CSS/Lumi_Home.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            overflow-x: hidden;
+        }
+
+        .card_wrapper {
+            position: relative;
+            height: 300px;
+            width: 100%;
+            max-width: 850px;
+            margin: auto;
+            margin-top: 5%;
+            margin-bottom: 50px;
+            padding: 0px;
+            border: 0.7px solid #6A5ACD;
+            border-radius: 30px;
+            background: linear-gradient(#dfc8ffe9, #b5e9ff);
+            overflow: visible;
+        }
+
+        .welcome_card {
+            overflow: hidden;
+            position: absolute;
+            background: none;
+        }
+
+        .card_content {
+            position: relative;
+            z-index: 5;
+            max-width: 600px;
+            padding: 30px;
+            margin-left: 1%;
+            margin-top: 3%;
+        }
+
+        .card_content h2 {
+            font-size: 4rem;
+            font-weight: 900;
+            color: #ff5786;
+            font-family: 'Times New Roman', Times, serif;
+            -webkit-text-stroke: 1px #000;
+            text-shadow:
+                -2px -2px 0 #fffaef,
+                2px -2px 0 #fffaef,
+                -2px 2px 0 #fffaef,
+                2px 2px 0 #fffaef;
+            text-align: left;
+            padding-left: 50px;
+        }
+
+        .card_content p {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #000;
+            direction: rtl;
+            padding-top: 3px;
+            padding-right: 0px;
+            padding-left: 50px;
+        }
+
+        .card_img {
+            position: absolute;
+            right: 50px;
+            bottom: -33px;
+            z-index: 10;
+            height: 138%;
+        }
+
+        .background_card {
+            position: absolute;
+            z-index: 1;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            border-radius: 30px;
+        }
+
+        .background_card .circle {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 1;
+        }
+
+        .background_card .circle:nth-child(1) {
+            width: 310px;
+            height: 310px;
+            bottom: -170px;
+            left: -200px;
+            background: #fffaef;
+        }
+
+        .background_card .circle:nth-child(2) {
+            width: 88px;
+            height: 88px;
+            bottom: 4px;
+            right: 290px;
+            background: #fffaef;
+        }
+
+        .background_card .circle:nth-child(3) {
+            width: 120px;
+            height: 120px;
+            top: -60px;
+            left: 300px;
+            background: #fffaef;
+        }
+
+        .background_card .icon1 {
+            position: absolute;
+            height: 115px;
+            left: 30px;
+            bottom: -3px;
+            transform: rotate(17deg);
+        }
+
+        .background_card .icon2 {
+            position: absolute;
+            height: 100px;
+            left: 460px;
+            top: 6px;
+            transform: rotate(-14deg);
+        }
+
+
+        .CardsWrapper {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            width: 100%;
+            max-width: 100%;
+            box-sizing: border-box;
+            margin-top: 100px;
+            margin-bottom: 5%;
+        }
+
+        .CardsWrapper--container {
+            padding-bottom: 7rem;
+        }
+
+        .CardsWrapper--container.mySwiper {
+            max-width: 850px;
+            margin: 0 auto;
+            overflow: hidden;
+            padding-bottom: 5rem;
+        }
+
+        .CardsWrapper--card {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 250px;
+            height: 500px;
+            min-height: 500px;
+            background-color: var(--white_color);
+            box-shadow: 2px 8px 18px hsla(0, 0%, 18%, 0.237);
+            padding: 2rem 1.5rem 3rem;
+            border-radius: 1.5rem;
+            text-align: center;
+            overflow: hidden;
+            margin-bottom: 50px;
+        }
+
+        .CardsWrapper--card:hover {
+            border: 3px solid var(--main_color);
+        }
+
+        .CardsWrapper--container .swiper-slide {
+            width: 300px;
+            display: flex;
+            justify-content: center;
+            box-sizing: border-box;
+            transition: transform 0.4s ease, box-shadow 0.3s ease;
+        }
+
+        .CardsWrapper--container .swiper-wrapper {
+            align-items: center;
+        }
+
+        .CardsWrapper--img {
+            width: 80%;
+            border: 3px solid #6A5ACD;
+            border-radius: 1.5rem;
+            margin: 0 auto 0.5rem;
+            cursor: pointer
+        }
+
+        .CardsWrapper--name {
+            font-family: 'Cairo', sans-serif;
+            font-size: 33px;
+            font-weight: 300px;
+            color: #6A5ACD;
+            text-shadow:
+                -2px -2px 0 #fffaef,
+                2px -2px 0 #fffaef,
+                -2px 2px 0 #fffaef,
+                2px 2px 0 #fffaef;
+            margin-bottom: 1.5rem;
+        }
+
+        .CardsWrapper--description {
+            color: var(--black_color);
+            font-size: 1.3rem;
+            direction: rtl;
+            text-align: center;
+        }
+
+        .CardsWrapper .swiper-pagination-bullets {
+            bottom: 4rem;
+        }
+
+        .CardsWrapper .swiper-pagination-bullet {
+            background-color: #ff5786;
+            transition: opacity 0.4s;
+        }
+
+        .CardsWrapper .swiper-button-prev {
+            left: calc(50% - 3rem);
+        }
+
+        .CardsWrapper .swiper-button-next {
+            right: calc(50% - 3rem);
+        }
+
+        .CardsWrapper .swiper-button-prev::after,
+        .CardsWrapper .swiper-button-next::after {
+            content: "";
+        }
+
+        .CardsWrapper :is(.swiper-button-prev, .swiper-button-next) {
+            top: initial;
+            bottom: 0;
+            width: 2.7rem;
+            height: 2.7rem;
+            background-color: var(--main_color);
+            font-size: 2rem;
+            font-weight: 600;
+            color: #fffaef;
+            border-radius: 50%;
+        }
+
+        .CardsWrapper .swiper-scrollbar {
+            display: none;
+        }
+
+        .CardsWrapper .swiper-button-prev:hover,
+        .CardsWrapper .swiper-button-next:hover {
+            background-color: #fffaef;
+            color: var(--main_color);
+            border: 2px solid var(--main_color);
+        }
+
+        .swiper-pagination {
+            position: relative;
+            margin-top: 15px;
+            margin-bottom: 60px;
+            text-align: center;
+        }
+
+        .swiper-pagination-bullet-active {
+            opacity: 1;
+            background: #ff6b81;
+            transform: scale(1.2);
+        }
+
+        .swiper-slide-active {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .swiper-slide a {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        @media (max-width:930px) {
+            .card_content {
+                width: 100%;
+                padding: 10px;
+            }
+
+            .card_wrapper {
+                width: 88%;
+                max-width: 570px;
+            }
+
+            .card_wrapper .card_img {
+                max-width: 177px;
+                margin-right: -50px !important;
+            }
+
+            .card_content h2 {
+                font-size: 3rem;
+                margin-left: 5px !important;
+            }
+
+            .card_content p {
+                font-size: 22px;
+                max-width: 63%;
+                margin-left: 0 !important;
+            }
+
+            .background_card .icon2 {
+                display: none;
+            }
+        }
+
+        @media (max-width:577px) {
+            .card_wrapper {
+                width: 88%;
+                max-width: 440px;
+            }
+
+            .card_wrapper .card_img {
+                max-width: 170px;
+                height: auto;
+                align-items: center;
+                margin-right: -70px !important;
+            }
+
+            .card_content h2 {
+                font-size: 2.5rem;
+                margin-left: -30px !important;
+            }
+
+            .card_content p {
+                font-size: 20px;
+                max-width: 66%;
+                margin-left: -30px !important;
+            }
+
+            .background_card .icon1,
+            .background_card .circle:nth-child(2) {
+                display: none;
+            }
+
+        }
+    </style>
+</head>
+
+<body class="home">
+
+    <div class="container">
+        <header>
+            <nav class="navbar">
+                <div class="nav_section center">
+                    <form action="#" class="search_form">
+                        <input type="search" placeholder="Search" required class="search_input">
+                        <button class="nav_btn search">
+                            <i class='bx bx-search'></i>
+                        </button>
+                    </form>
+                </div>
+                <div class="nav_section right">
+                    <button class="nav_btn theme">
+                        <i class='bx bx-moon'></i>
+                    </button>
+                    <img src="Lumi_IMGs/Lumi_icon2.png" alt="User Image" class="user_img">
+                </div>
+            </nav>
+        </header>
+    </div>
+
+    <main class="wrapper_layout">
+
+        <aside class="sidebar">
+            <div class="link_conainer">
+                <div class="link_siction">
+
+                    <div class="side_section">
+                        <button class="nav_btn menu">
+                            <i class='bx  bxs-menu'></i>
+                        </button>
+                        <div class="link_item">
+                            <i class='bx  bx-intellect'></i>
+                            <span class="logo_name link_text">Neurons</span>
+                        </div>
+                    </div>
+
+                    <a href="#/" class="link_item">
+                        <i class='bx  bx-home-heart'></i>
+                        <span class="link_text">Home</span>
+                    </a>
+                    <a href="#/about" class="link_item">
+                        <i class='bx  bx-message-circle-question-mark'></i>
+                        <span class="link_text">about</span>
+                    </a>
+                    <a href="#/community" class="link_item">
+                        <i class='bx bx-community'></i>
+                        <span class="link_text">Community</span>
+                    </a>
+                    <a href="#/awarness" class="link_item">
+                        <i class='bx  bx-handshake'></i>
+                        <span class="link_text">Awareness</span>
+                    </a>
+                    <a href="#/library" class="link_item">
+                        <i class='bx  bx-book-library'></i>
+                        <span class="link_text">Resource Library</span>
+                    </a>
+                    <a href="#/under_construction" class="link_item">
+                        <i class='bx  bx-blocks'></i>
+                        <span class="link_text">Interactive Activities</span>
+                    </a>
+                    <a href="#/under_construction" class="link_item">
+                        <i class='bx  bx-parent-child'></i>
+                        <span class="link_text">Parent Panel</span>
+                    </a>
+                </div>
+
+                <div class="section_separator"></div>
+                <div class="link_siction second">
+
+                    <h3 class="section_title"><i class='bx  bx-book-library'></i>Resource Library</h3>
+                    <a href="#/video_gallery" class="link_item">
+                        <i class='bx  bx-slideshow'></i>
+                        <span class="link_text">Videos</span>
+                    </a>
+                    <a href="#/book_gallery" class="link_item">
+                        <i class='bx  bx-book-heart'></i>
+                        <span class="link_text">Books</span>
+                    </a>
+                    <a href="#/pdf_gallery" class="link_item">
+                        <i class='bx  bx-file-heart'></i>
+                        <span class="link_text">Researchs</span>
+                    </a>
+
+                </div>
+                <div class="section_separator"></div>
+                <div class="link_siction second">
+
+                    <h3 class="section_title"><i class='bx  bx-book-library'></i>Social Community</h3>
+                    <a href="#/community" class="link_item">
+                        <i class='bx  bx-image-alt'></i>
+                        <span class="link_text">Posts</span>
+                    </a>
+                    <a href="#/chat" class="link_item">
+                        <i class='bx  bx-message-circle-heart'></i>
+                        <span class="link_text">Chat</span>
+                    </a>
+                    <a href="#" class="link_item">
+                        <i class='bx  bx-robot'></i>
+                        <span class="link_text">Chatbot AI</span>
+                    </a>
+
+                </div>
+            </div>
+
+        </aside>
+
+        <div class="main_content" id="mainContent"></div>
+
+    </main>
+
+    <script src="JS/swiper-bundle.min.js"></script>
+    <script src="JS/Lumi.js"></script>
+    <script src="JS/url_router.js"></script>
+
+</body>
+
+</html>

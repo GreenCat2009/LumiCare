@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/Lumi.CSS">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <title>LumiCare Project</title>
+</head>
+
+<body>
+    <header>
+        <nav class="nav">
+            <a href="#" class="nav_logo">
+                <h2 class="logo_name"><i class='bx  bx-intellect'></i>Neurons</h2>
+            </a>
+            <ul class="nav_items">
+                <li class="signup">
+                    <a href="#" class="nav_link btnSignup-popup">Sign up</a>
+                </li>
+                <li class="login">
+                    <a href="#" class="nav_link btnLogin-popup">Login</a>
+                </li>
+            </ul>
+
+
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero_section">
+            <div class="hero_content">
+                <div class="hero_details">
+                    <h1 class="title">Lumi Care</h1>
+                    <h2 class="title1">مشاعر، تواصل و وعي!</h2>
+                    <h3 class="subtitle">وسيلة ذكية لدعم صحة أطفال طيف التوحد وأسرهم...
+                        وفتح أبواب للتواصل مع العالم من حولهم.</h3>
+                    <div class="button">
+                        <a href="#" class="start_btn" onclick="startApp()">Start Now</a>
+                    </div>
+                </div>
+                <div class="hero_image">
+                    <img src="Lumi_IMGs/maincharacter_Lumi.png" alt="Lumi Character" class="Lumi_image">
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <div class="wrapper">
+        <span class="login_animation"></span>
+        <span class="login_animation2"></span>
+        <span class="close_btn">&times;</span>
+
+        <div class="login_form box">
+            <h2 class="animition" style="--i:0; --j:21">Login</h2>
+            <form id="loginForm">
+                <div class="input_box animition" style="--i:1; --j:22">
+                    <input type="email" id="loginEmail" required>
+                    <label>Email</label>
+                    <i class='bx  bx-user'></i>
+                </div>
+                <div class="input_box animition" style="--i:2; --j:23">
+                    <input type="password" id="loginPassword" required>
+                    <label>Password</label>
+                    <i class='bx  bx-lock'></i>
+                </div>
+                <button type="submit" class="login_btn animition" style="--i:3; --j:24">Login</button>
+                <div class="lorgeg_link animition" style="--i:4; --j:25">
+                    <p>Don't have an account? <a href="#" class="register_link">Sign Up</a></p>
+                </div>
+
+            </form>
+        </div>
+        <div class="welcome_text box">
+            <h2 class="animition" style="--i:0; --j:20">مرحبًا بعودتك!</h2>
+            <p class="animition" style="--i:1; --j:21">رعاية أعمق، تواصل أذكي.</p>
+        </div>
+
+        <div class="signup_form box">
+            <h2 class="animition" style="--i:17; --j:0">Sign Up</h2>
+            <form id="signupForm">
+                <div class="input_box animition" style="--i:18; --j:1">
+                    <input type="text" id="signupUsername" required>
+                    <label>Username</label>
+                    <i class='bx  bx-user'></i>
+                </div>
+                <div class="input_box animition" style="--i:19; --j:2">
+                    <input type="email" id="signupEmail" required>
+                    <label>Email</label>
+                    <i class='bx  bx-envelope'></i>
+                </div>
+                <div class="input_box animition" style="--i:20; --j:3">
+                    <input type="password" id="signupPassword" required>
+                    <label>Password</label>
+                    <i class='bx  bx-lock'></i>
+                </div>
+                <button type="submit" class="login_btn animition" style="--i:21; --j:4">Sign Up</button>
+                <div class="lorgeg_link animition" style="--i:22; --j:5">
+                    <p>Already have an account? <a href="#" class="login_link">Login</a></p>
+                </div>
+            </form>
+        </div>
+
+        <div class="register_text box">
+            <h2 class="animition" style="--i:17; --j:0">مرحبًا بك في لومي كير!</h2>
+            <p class="animition" style="--i:18; --j:1">رعاية أعمق، تواصل أذكي.</p>
+        </div>
+    </div>
+
+    <script src="JS/Lumi.js"></script>
+</body>

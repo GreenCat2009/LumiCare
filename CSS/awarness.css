@@ -1,0 +1,181 @@
+.awarness_container {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+    padding: 10px 90px;
+    align-items: center;
+    background: radial-gradient(circle at bottom right,
+            #fffaef 0%,
+            #fffaefd8 40%,
+            transparent 92%);
+    box-sizing: border-box;
+
+}
+
+.autism_info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 44px;
+}
+
+.autism_info .info_img {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.autism_info .info_img .autism_img {
+    width: 370px;
+    max-width: 100%;
+    transition: transform 0.4s ease;
+}
+
+.autism_info .info_img .autism_img:hover {
+    transform: scale(1.07);
+}
+
+.autism_info .info_text {
+    flex: 2;
+    margin-right: 40px;
+}
+
+h2.div_title {
+    font-size: 2.3rem;
+    font-weight: 800;
+    text-align: right;
+    direction: rtl;
+    color: var(--main_color);
+    text-shadow:
+        -1.5px -1.5px 0 #fffaef,
+        1.5px -1.5px 0 #fffaef,
+        -1.5px 1.5px 0 #fffaef,
+        1.5px 1.5px 0 #fffaef;
+    margin-bottom: 17px;
+}
+
+.info_text ul {
+    display: grid;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.info_text ul>li {
+    position: relative;
+    color: var(--black_color);
+    line-height: 1.8;
+    font-size: 1.3rem;
+    text-align: right;
+    direction: rtl;
+    margin-bottom: 16px;
+    padding: 10px 70px 13px 15px;
+    overflow: visible;
+    cursor: default;
+    transition: transform .26s ease;
+}
+
+.info_text ul>li::after {
+    content: "🧩";
+    position: absolute;
+    top: 50%;
+    right: 26px;
+    font-size: 20px;
+    z-index: 2;
+    transform: translateY(-50%);
+}
+
+
+.info_text ul>li:hover {
+    transform: translateY(-7px);
+}
+
+.info_text label {
+    color: var(--black_color);
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: right;
+    direction: rtl;
+    padding: 13px 17px 13px 22px;
+}
+
+.autism_video {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.autism_video iframe {
+    border-radius: 1rem;
+}
+
+.awarness_container p {
+    color: var(--black_color);
+    font-size: 2rem;
+    text-align: right;
+    direction: rtl;
+    margin-bottom: 50px;
+}
+
+
+@media (max-width: 1000px) {
+    .awarness_container {
+        padding: 17px 25px;
+    }
+
+    .autism_info {
+        gap: 17px;
+    }
+
+    .autism_info .info_img {
+        margin-top: 13px;
+    }
+
+    .info_text ul>li {
+        padding-right: 57px;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    h2.div_title {
+        font-size: 2rem;
+    }
+
+    .autism_info {
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+    }
+
+    .autism_info .info_text {
+        margin-right: 0;
+        width: 100%;
+    }
+
+    .info_text ul>li {
+        text-align: center;
+        padding: 10px 17px;
+    }
+
+    .info_text ul>li::after {
+        right: 10px;
+        top: 13px;
+        transform: none;
+        display: inline-block;
+    }
+
+    .autism_info .info_img .autism_img {
+        width: 300px;
+    }
+
+    .video-ratio {
+        max-width: 100%;
+    }
+}

@@ -1,0 +1,204 @@
+.community_container {
+    position: relative;
+    width: 77%;
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    margin-top: 0;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.6rem 2rem;
+    font-weight: 500;
+    border-radius: 2rem;
+    cursor: pointer;
+    transition: all 300ms ease;
+}
+
+.user_img {
+    width: 3rem;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid #6A5ACD;
+    margin-right: 1rem;
+}
+
+.middle_part {
+    flex: 2;
+    margin-right: 3rem;
+    padding: 2rem 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.middle_part .create_post {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: -1rem;
+    margin-bottom: 10px;
+    background: hsl(252, 30%, 95%);
+    padding: 0 4rem;
+    border-radius: 2rem;
+}
+
+.middle_part .create_post input[type='text'] {
+    justify-self: start;
+    width: 100%;
+    padding-left: 1rem;
+    color: #6A5ACD;
+    background: transparent;
+    margin-right: 1rem;
+    border: none;
+}
+
+.middle_part .create_post .post_btn {
+    border: none;
+    background: #6A5ACD;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 30px;
+    padding: 0.5rem 1.5rem;
+}
+
+.middle_part .posts .post {
+    background: hsl(252, 30%, 95%);
+    border-radius: 2rem;
+    padding: 1rem 2rem;
+    margin: 1rem 0;
+    line-height: 1.5;
+    max-width: 770px;
+}
+
+.middle_part .post .head {
+    display: flex;
+    justify-content: space-between;
+}
+
+.middle_part .post .user {
+    display: flex;
+    gap: 1rem;
+}
+
+.middle_part .post p {
+    color: #000000;
+    font-size: 1.2rem;
+    text-align: right;
+    direction: rtl;
+    margin: 1rem auto;
+}
+
+.middle_part .post .photo {
+    border-radius: 0.7rem;
+    overflow: hidden;
+    margin: 0.7rem auto;
+    text-align: center;
+    justify-content: center;
+}
+
+.middle_part .post .action_btns {
+    width: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0.6rem;
+}
+
+.middle_part .post button {
+    border: none;
+    cursor: pointer;
+    height: 40px;
+    width: 50px;
+    background: none;
+}
+
+.middle_part .post button :hover {
+    color: #6A5ACD;
+    font-size: 1.7rem;
+}
+
+.middle_part .post button i {
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.community_container .right_part {
+    height: max-content;
+}
+
+.right_part .buttons_container {
+    position: fixed;
+    bottom: 0rem;
+    right: 3rem;
+    padding: 1rem;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 999;
+}
+
+.right_part .buttons_container .btn {
+    display: flex;
+    width: 70px;
+    height: 70px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 3rem;
+    border: none;
+}
+
+.right_part .buttons_container .btn {
+    background: #6A5ACD;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+.right_part .buttons_container .btn:hover {
+    transform: scale(1.1);
+}
+
+.buttons_container a {
+    text-decoration: none;
+    height: 70px;
+    width: 70px;
+}
+
+@media (max-width:777px) {
+
+    .community_container {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .middle_part {
+        margin-right: 5rem;
+        padding: 1rem;
+    }
+
+    .middle_part .posts .post {
+        max-width: 100%;
+        padding: 1rem;
+    }
+
+    .right_part .buttons_container {
+        right: 0.7rem;
+    }
+
+    .right_part .buttons_container .btn {
+        width: 60px;
+        height: 60px;
+        font-size: 2rem;
+    }
+}
